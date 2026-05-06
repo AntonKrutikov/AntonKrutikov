@@ -1,0 +1,8 @@
+{
+    "markdown-pdf.styles": [
+        "./pdf-style.css"
+    ],
+    "markdown-pdf.outputDirectory": "pdf",
+    "markdown-pdf.outputDirectoryRelativePathFile": false,
+    "markdown-pdf.displayHeaderFooter": false,
+}
